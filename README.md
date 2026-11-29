@@ -7,15 +7,13 @@ The dashboard helps transform marketing data into actionable insights, enabling 
 
 ## Dashboard Preview
 
-### Dashboard Screenshot
-<!-- Add your dashboard screenshot below -->
 
-![KSA Marketing Campaign Performance Dashboard](images/dashboard.png)
+https://github.com/WALAAMASOUD-HUP/KSA-Marketing-Campaign-Performance-Dashboard/issues/new
 
-### Dashboard Demo
-<!-- Add your project demo video or GIF below -->
 
-[Watch the Dashboard Demo](videos/dashboard-demo.mp4)
+
+<img width="1600" height="720" alt="P2" src="https://github.com/user-attachments/assets/d6b22010-2cde-477e-8b48-5eca63e6fc05" />
+
 
 ## Key Features
 
